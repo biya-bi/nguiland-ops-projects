@@ -4,3 +4,4 @@ resources:
   - cicd
   - maven
   - ostock
+  - platform
